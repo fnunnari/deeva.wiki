@@ -10,8 +10,8 @@ Please, see the main [DeEvA README](https://github.com/fnunnari/deeva) for more 
 
 ## Content
 
-* [Setting up the Voting Platform](SetupTheVotingPlatform.md) - explains how to install the web platform, used to collect the user votes.
-* [Configure an experiment](ConfigureAnExperiment.md) - explains how to create and configure a new experiment for the online web platform.
+* [Setting up the Voting Platform](SetupTheVotingPlatform) - explains how to install the web platform, used to collect the user votes.
+* [Configure an experiment](ConfigureAnExperiment) - explains how to create and configure a new experiment for the online web platform.
 
 ## History
 
