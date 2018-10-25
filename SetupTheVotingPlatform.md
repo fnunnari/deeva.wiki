@@ -1,6 +1,6 @@
 # Set up a Deeva Voting Platform developer server
 
-This sums up the steps to set up a development server for the *Deeva* voting platform. It is expected that **Python 3** and a **MySQL** server are already installed.
+This sums up the steps to set up a development server for the *Deeva* voting platform. It is expected that **Python 3.6** or newer and a **MySQL** server are already installed.
 
 ```sh
 sudo apt-get install mysql-server
@@ -181,6 +181,26 @@ Go into the project and copy the template for the special_settings file. This fi
 cd /var/www/django/deeva/VotingPlatform/deeva/deeva
 cp special_settings_template.py special_settings.py
 editor special_settings.py
+```
+
+In the end the file should look similar to this.
+
+```py
+DEBUG = False #enable debug for developping
+ALLOWED_HOSTS = ['*'] #allow local server to be host
+MEDIA_ROOT = '/var/www/django/deeva/VotingPlatform/media/' #place to store uploaded media 
+STATIC_ROOT = '/var/www/django/deeva/VotingPlatform/static/'  #place to store static media 
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql', 
+        'NAME': 'deeva',
+        'USER': 'deeva',
+        'PASSWORD': 'PASSWORD',
+        'HOST': 'localhost',   # Or an IP Address that your DB is hosted on
+        'PORT': '3306',
+    }
+}
 ```
 
 Now it should be possible to run the built-in development server of Django.
